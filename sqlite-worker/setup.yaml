@@ -1,0 +1,4 @@
+# Keep the worker paused while you prepare a new volume and queue the first job.
+services:
+  stock-forecast:
+    command: ["sleep", "infinity"]

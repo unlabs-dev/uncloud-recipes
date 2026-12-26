@@ -1,0 +1,19 @@
+services:
+  stock-forecast:
+    build: .
+    image: local/stock-forecast:demo-1
+    pull_policy: never
+    x-machines:
+      - "${REPORT_MACHINE:?Set REPORT_MACHINE to a single machine name}"
+    init: true
+    stop_grace_period: 130s
+    deploy:
+      replicas: 1
+      update_config:
+        order: stop-first
+    volumes:
+      - stock-forecast-state:/app/first-job/state
+
+volumes:
+  stock-forecast-state:
+    external: true

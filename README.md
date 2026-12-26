@@ -11,6 +11,8 @@ services on [Uncloud](https://github.com/psviderski/uncloud).
 - [**WordPress with MariaDB**](wordpress-mariadb/) - Complete WordPress site with MariaDB database backend.
 - [**External services**](external-services/) - Expose services running outside of uncloud (bare-metal hosts, BMC
   controllers, smart home hubs) via the managed Caddy reverse proxy.
+- [**SQLite background worker**](sqlite-worker/) - Queue a stock forecast, replace the container and read the result
+  on the same machine.
 
 ## Contributing
 
